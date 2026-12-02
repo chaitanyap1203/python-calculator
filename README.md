@@ -1,24 +1,24 @@
 # python-calculator
 # A clean, beginner-friendly command-line calculator built in Python with input validation and zero-division handling.
 
-def add(x: float, y: float):
+    def add(x: float, y: float):
     return x + y
 
-def subtract(x: float, y: float):
+    def subtract(x: float, y: float):
     return x - y
 
 
-def multiply(x: float, y: float):
+    def multiply(x: float, y: float):
     return x * y
 
 
-def divide(x: float, y: float):
+    def divide(x: float, y: float):
     if y == 0:
         return("Cannot divide by zero.")
     return x / y
 
 
-def get_number(prompt: str):
+    def get_number(prompt: str):
     while True:
         try:
             return float(input(prompt))
@@ -26,7 +26,7 @@ def get_number(prompt: str):
             print("Invalid input. Please enter a numeric value.")
 
 
-def main() -> None:
+    def main() -> None:
     operations = {
         "1": ("+", add),
         "2": ("-", subtract),
@@ -68,8 +68,8 @@ def main() -> None:
             print(f"\nError: {err}")
 
 
-if __name__ == "__main__":
+    if __name__ == "__main__":
     main()
 
 
-main()
+    main()
